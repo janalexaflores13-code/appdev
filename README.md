@@ -1,6 +1,3 @@
-# appdev
-My first repository
-
 # My Favorite Series: *Stranger Things*
 I love **Stranger Things** because the story is so bold and unique. I like it because it’s different from everything else I’ve watched, including *The 100*. I don’t know — I just feel something different with this series. The show gives me something I can’t explain, like it has a special vibe that really stands out.
 
